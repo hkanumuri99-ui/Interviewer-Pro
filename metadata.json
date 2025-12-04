@@ -1,0 +1,5 @@
+{
+  "name": "AI Interviewer Pro",
+  "description": "An intelligent interview simulation app that assesses candidates against specific job descriptions using their resume. Provides real-time technical questions and comprehensive post-interview feedback.",
+  "requestFramePermissions": []
+}
